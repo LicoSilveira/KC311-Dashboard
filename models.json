@@ -1,0 +1,100 @@
+{
+ "n_rows": 34224,
+ "n_test": 8556,
+ "baseline_accuracy": 0.6936652641421225,
+ "models": {
+  "Logistic Regression (balanced)": {
+   "accuracy": 0.6427068723702665,
+   "precision": 0.8129621574597651,
+   "recall": 0.6298230834035383,
+   "f1": 0.7097692964967246,
+   "recall_slow": 0.6718809614650897,
+   "precision_slow": 0.44492167761495705,
+   "auc": 0.7076868607421041,
+   "confusion": [
+    [
+     1761,
+     860
+    ],
+    [
+     2197,
+     3738
+    ]
+   ]
+  },
+  "Random Forest (balanced)": {
+   "accuracy": 0.6521739130434783,
+   "precision": 0.8304668304668305,
+   "recall": 0.6264532434709351,
+   "f1": 0.7141759508259701,
+   "recall_slow": 0.7104158718046547,
+   "precision_slow": 0.456484432458936,
+   "auc": 0.7392787565406362,
+   "confusion": [
+    [
+     1862,
+     759
+    ],
+    [
+     2217,
+     3718
+    ]
+   ]
+  },
+  "Logistic Regression + SMOTE": {
+   "accuracy": 0.6384992987377279,
+   "precision": 0.8152173913043478,
+   "recall": 0.6192080876158382,
+   "f1": 0.7038207411663315,
+   "recall_slow": 0.682182373140023,
+   "precision_slow": 0.441699604743083,
+   "auc": 0.70764256811117,
+   "confusion": [
+    [
+     1788,
+     833
+    ],
+    [
+     2260,
+     3675
+    ]
+   ]
+  },
+  "Random Forest + SMOTE": {
+   "accuracy": 0.6561477325853202,
+   "precision": 0.8249728555917482,
+   "recall": 0.6401010951979781,
+   "f1": 0.7208728652751423,
+   "recall_slow": 0.6924837848149561,
+   "precision_slow": 0.45937737281700836,
+   "auc": 0.7370610392954065,
+   "confusion": [
+    [
+     1815,
+     806
+    ],
+    [
+     2136,
+     3799
+    ]
+   ]
+  }
+ },
+ "importance": {
+  "year": 0.3086212242258364,
+  "month": 0.20265451806629964,
+  "hour": 0.17359792984007752,
+  "issue_type_clean_street_maintenance": 0.07038499406730508,
+  "location_type_other": 0.06875044639065758,
+  "issue_type_clean_pothole": 0.05567848210497916,
+  "location_type_street": 0.03621506381114978,
+  "num_potholes_multiple": 0.013591597931732105,
+  "num_potholes_entire_block": 0.01069620238403964,
+  "num_potholes_one": 0.009374200044306023,
+  "day_of_week_Thursday": 0.007329588238587938,
+  "day_of_week_Monday": 0.006484067471255151,
+  "day_of_week_Tuesday": 0.006193993155071898,
+  "day_of_week_Friday": 0.005989649602297687,
+  "day_of_week_Wednesday": 0.00572843633638023
+ }
+}
